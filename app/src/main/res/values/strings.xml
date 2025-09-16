@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">kosci-mkoe</string>
+    <string name="tytul">Gra w kości. Autor 0000000000</string>
+    <string name="rzut">RZUĆ KOŚĆMI</string>
+    <string name="wyniklosowania">Wynik tego losowania:</string>
+    <string name="wynikgry">Wynik gry:</string>
+    <string name="reset">RESETUJ WYNIK</string>
 </resources>
